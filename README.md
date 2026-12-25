@@ -100,3 +100,7 @@ Developed as an academic web development project.
 ## License
 
 This project is available for educational and learning purposes.
+
+## Homepage Preview
+
+![BookBazaar Homepage](screenshots/homepage.png)
